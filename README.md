@@ -39,6 +39,8 @@ See `DOCUMENTATION.md` for architecture, models, and endpoints.
 ## Screenshots
 Add output screenshots in `screenshots/` and update this file with markdown image links.
 
+![Product List Screenshot](screenshots/product_list.png)
+
 ## Output Folder
 Saved sample output files are in `output/`.
 - `output/product_list_output.txt`: sample HTML output for `/products/` listing.
