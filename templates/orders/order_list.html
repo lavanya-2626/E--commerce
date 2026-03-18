@@ -1,0 +1,38 @@
+<h2>Order List</h2>
+
+<style>
+    /* page background & basic font */
+    body {
+        background: #f4f4f4;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+    }
+
+    /* each order as a “card” */
+    .order-card {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        padding: 12px 16px;
+        margin-bottom: 16px;
+        box-shadow: 0 1px 3px rgba(0,0,0,.1);
+    }
+
+    .order-card p {
+        margin: 4px 0;
+        color: #333;
+    }
+
+    .order-card p:first-child {
+        font-weight: bold;
+    }
+</style>
+
+{% for order in orders %}
+    <div class="order-card">
+        <p>Product: {{ order.product.name }}</p>
+        <p>Quantity: {{ order.quantity }}</p>
+        <p>Date: {{ order.order_date }}</p>
+    </div>
+{% endfor %}
