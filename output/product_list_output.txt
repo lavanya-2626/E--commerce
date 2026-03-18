@@ -1,0 +1,11 @@
+Product listing output (rendered HTML snippet):
+
+<h2>Product List</h2>
+<div class="product-card">
+  <img class="product-image" src="/media/products/example.jpg" alt="Example Product">
+  <h3>Example Product</h3>
+  <p>₹199</p>
+  <button>Add to Cart</button>
+</div>
+
+This file is a saved sample output for the product list page showing product images.

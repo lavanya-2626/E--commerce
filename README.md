@@ -39,6 +39,10 @@ See `DOCUMENTATION.md` for architecture, models, and endpoints.
 ## Screenshots
 Add output screenshots in `screenshots/` and update this file with markdown image links.
 
+## Output Folder
+Saved sample output files are in `output/`.
+- `output/product_list_output.txt`: sample HTML output for `/products/` listing.
+
 ## GitHub Publish Steps
 1. Create a repository on GitHub.
 2. Add remote and push:
